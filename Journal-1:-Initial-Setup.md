@@ -1,5 +1,3 @@
-# Journal 1
-
 ## Table of Contents
 
 [Objective](#Objective)
