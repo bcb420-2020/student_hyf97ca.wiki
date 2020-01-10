@@ -12,3 +12,9 @@ Github: hyf97ca
 
 
 # Journal Entries
+
+[Journal 1: Initial setup](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-1:-Initial-Setup)
+
+# Insights
+
+Currently none.
