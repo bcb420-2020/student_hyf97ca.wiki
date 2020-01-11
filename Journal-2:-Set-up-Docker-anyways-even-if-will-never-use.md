@@ -77,7 +77,7 @@ To generate this message, Docker took the following steps:
 * As expected, this will take forever and eat all of my bandwidth, but it seems to be working.
 Will update further when this is done.
 
-*Actually, for our intents and purposes the amount of work that would be considered necessary for class is done here. Running the container is trivial.
+* Actually, for our intents and purposes the amount of work that would be considered necessary for class is done here. Running the container is trivial.
 
 Time used: 2h+ of waiting for R to install AGAIN inside a VM inside my VM End date: 2020-01-10
 
