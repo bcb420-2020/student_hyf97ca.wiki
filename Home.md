@@ -14,7 +14,9 @@ Github: hyf97ca
 # Journal Entries
 
 [Journal 1: Initial setup](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-1:-Initial-Setup)
+
 [Journal 2: Docker bad](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-2:-Set-up-Docker-anyways-even-if-will-never-use)
+
 # Insights
 
 * Docker was as slow as I thought it was going to be running in a quad-core VM Windows host on the latest and greatest PC hardware. Too bad I'm not going to be virtualizing Windows any time soon...
