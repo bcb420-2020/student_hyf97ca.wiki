@@ -27,8 +27,10 @@ Journal entry:
 To search for our protein of interest, we utilized a variation of the BLAST algorithm (1997) initially proposed by Althschul, Madden, Schäffer, et al. as implemented by the NCBI.
 
 Stack overflow:
+```
 # We need to increase the accuracy of the floating point operations, 
 # hence we round to even as suggested by Frunze on Stack Overflow (2012)
+```
 
 Classmate journal:
 As Huang (2019) said in his previous journal entry on plagiarism, ...
