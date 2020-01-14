@@ -22,3 +22,6 @@ Github: hyf97ca
 # Insights
 
 * Docker was as slow as I thought it was going to be running in a quad-core VM Windows host on the latest and greatest PC hardware. Too bad I'm not going to be virtualizing Windows any time soon...
+```
+Nerdy explanation: I am inefficiently running Windows as host operating system when I could've switched to Linux which has a much better scheduler and hence more efficient use of my almost server-grade CPU. For the low low price (~$600, + time and opportunity cost of throwing away perfectly good existing equipment) of replacing my computer case, motherboard, and power supply (my current parts cost me ~$200, I need to replace motherboard with one with more PCI-E slots, I need to run two GPUs, since my processor does not have integrated graphics, so I can passthrough one of them, my current power supply is inadequate for its current peak load, two GPUs would kill it for sure), I could even set up a proper dedicated server and a Windows virtual machine(with aforementioned GPU passthrough so I can run programs that need graphics!) for all of my day-day needs (I need windows for day-day use and gaming, even if Linux claims to have replaced that)!
+```
