@@ -16,6 +16,7 @@ Github: hyf97ca
 [Journal 1: Initial setup](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-1:-Initial-Setup)
 
 [Journal 2: Docker bad](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-2:-Set-up-Docker-anyways-even-if-will-never-use)
+[Journal 3: Cramming general course prep before practice test](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-3:-Rushing-general-course-prep)
 
 # Insights
 
