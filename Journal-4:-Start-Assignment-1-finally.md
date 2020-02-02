@@ -43,6 +43,7 @@ Based on the results I got, and rereading the summaries, I deduced that there we
 
 From intuition, homozygous would probably show much more differentiated results than heterozygous, so I went to the superseries and checked the [homozygous experiment](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120200) as well. Unfortunately, this supplementary file had ExpressionMatrix in its name instead of RawCountMatrix. I checked this file as well though, and it looked pretty much identical to the raw count labeled matrix, with slightly different column names.
 As far as I know, it's also a raw counts file.
+Because this seemed to meet requirements, I claimed it on the student wiki.
 
 Time elapsed: 2h.
 
