@@ -41,7 +41,7 @@ It had a supplementary data file with RawCountMatrix in it, which is what I want
 I was unsure what the [HET] tag meant at the end of the title, so I googled that.
 Based on the results I got, and rereading the summaries, I deduced that there were two different experiments using heterozygous mutants as well as homozygous mutants.
 
-From intuition, homozygous would probably show much more differentiated results than heterozygous, so I went to the superseries and checked the homozygous experiment as well. Unfortunately, this supplementary file had ExpressionMatrix in its name instead of RawCountMatrix. I checked this file as well though, and it looked pretty much identical to the raw count labeled matrix, with slightly different column names.
+From intuition, homozygous would probably show much more differentiated results than heterozygous, so I went to the superseries and checked the [homozygous experiment](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120200) as well. Unfortunately, this supplementary file had ExpressionMatrix in its name instead of RawCountMatrix. I checked this file as well though, and it looked pretty much identical to the raw count labeled matrix, with slightly different column names.
 As far as I know, it's also a raw counts file.
 
 Time elapsed: 2h.
