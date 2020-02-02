@@ -19,5 +19,9 @@ work through RPR-GEO2R learning unit.
 
 ## Progress:
 
+Need to install Docker outside of my virtual machine onto my host OS so I can pull the class image, because I think I actually do need to look at it, even if I don't use it in the end
+So first things first, do that (for Windows) (original prep was for linux inside a VM)
+
+Meanwhile, since I don't have the 'proper' R environment, I will use built in online GEO search tools to see what they have while I am downloading files.
 
 ## Conclusion:
