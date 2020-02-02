@@ -28,7 +28,7 @@ Looking through GEO's web application, I used the available filters to make my s
 I selected Homo sapiens as organism, put publication date from 2017 January through 2020 December, specified sample counts from 6 to 12, and the presence of a supplementary file in TXT format.
 In the actual search query, I used "(gse[filter]) neural".
 I wanted to look for experiments on neural tissue in general.
-This got me down to about 100 results (96) on the web applications.
+This got me down to about 100 results (96) on the web application.
 
 Out of the results, I read their descriptions, searching for things that looked interesting and matched the healthy vs diseased experiment model. I then manually looked for raw counts in the supplementary files.
 Having used featurecounts using Rsubread from SRA raw fastq files myself in the past, I really didn't really want to do the processing myself.
