@@ -60,5 +60,38 @@ Scrolling through the list, I don't think there were any duplicate mappings. I s
 
 Time elapsed: 1 hour
 
+I checked the counts table for duplicates using code from Lecture 4:
+```
+#are there any duplicates? Code adapted from Lecture 4 slide 23
+summarized_gene_counts <- sort(table(counts$Geneid),decreasing = TRUE)
+summarized_gene_counts[which(summarized_gene_counts>1)[1:10]]
+```
+This returned 10 NAs.
+
+On a whim, I also decided to check the HUGO mapping.
+```
+#Duplicate hgnc symbols?
+summarized_hgnc_counts <- sort(table(data_id_conversion$hgnc_symbol),decreasing = TRUE)
+summarized_hgnc_counts[which(summarized_hgnc_counts>1)[1:10]]
+   BTNL2   DDX39B    DHX16    FLOT1     GNL1    HLA-A  HLA-DMA  HLA-DMB HLA-DPA1 
+   10897        8        8        8        8        8        8        8        8        8 
+
+```
+There are quite a few duplicates.
+For instance, using RStudio to easily search through the id mapping:
+```
+ensembl_gene_id
+hgnc_symbol
+12647	ENSG00000204290	BTNL2
+38959	ENSG00000224242	BTNL2
+39004	ENSG00000225845	BTNL2
+39449	ENSG00000224770	BTNL2
+39460	ENSG00000225412	BTNL2
+39473	ENSG00000226127	BTNL2
+39985	ENSG00000229597	BTNL2
+39989	ENSG00000229741	BTNL2
+```
+I'm going to have to deal with these somehow.
+
 ## Conclusion:
 
