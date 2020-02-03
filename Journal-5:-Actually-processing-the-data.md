@@ -58,5 +58,7 @@ I also noticed that there were a LOT of missing entries even if this table is sh
 
 Scrolling through the list, I don't think there were any duplicate mappings. I should probably write an R expression to confirm this. I should also confirm that there aren't any duplicates in my counts file.
 
+Time elapsed: 1 hour
+
 ## Conclusion:
 
