@@ -62,4 +62,24 @@ docker run -e PASSWORD=****** -d -p 8787:8787 -v "E://docker//volumes//bcb420_co
 ```
 so now that I have a test unit for running my script as would be run during marking, I'll simply install the packages that were specified in the dockerfile on the wiki and work from my regular R installation.
 
+Testing GEOquery:
+Using the same function as in Lecture 3 slides:
+```
+sfiles = getGEOSuppFiles('GSE120200')
+counts = read.delim(rownames(sfiles)[1],header=TRUE)
+head(counts)
+```
+produced the appropriate output when I compiled the R markdown I made.
+
+End date: 2020-02-03 early morning
+Time elapsed: about 4 h
+
 ## Conclusion:
+Finding the dataset was not too bad considering I didn't actually use GEOmetadb which is what we covered.
+GEO native website search tools are usable.
+
+I had more trouble finding the docker image than actually using it.
+Spending several hours looking for it was NOT fun.
+Then I ran the container, tested it to make sure it could work,
+and ending up just using RStudio native from my computer after setting THAT up.
+That was a huge waste of time and I probably could've completed the rest of the assignment if I concertedly concentrated for that period of time.
