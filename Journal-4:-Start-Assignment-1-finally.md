@@ -56,4 +56,10 @@ I looked into the RPR-GEO2R learning unit and it wasn't quite relevant to assign
 
 I knew there was a prebuilt image somewhere, but scouring the course wiki I did not find any references of it, and I didn't save the link when it was announced. After several hours of half-hearted searching, it occurred to me to look on docker hub and I FINALLY found the (deprecated) image and started downloading it.
 
+```
+docker pull risserlin/bcb420-base-image
+docker run -e PASSWORD=****** -d -p 8787:8787 -v "E://docker//volumes//bcb420_course_work:/home/rstudio/projects" risserlin/bcb420-base-image
+```
+so now that I have a test unit for running my script as would be run during marking, I'll simply install the packages that were specified in the dockerfile on the wiki and work from my regular R installation.
+
 ## Conclusion:
