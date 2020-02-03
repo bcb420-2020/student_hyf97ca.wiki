@@ -27,6 +27,8 @@ Github: hyf97ca
 
 * Docker was as slow as I thought it was going to be running in a quad-core VM Windows host on the latest and greatest PC hardware. Too bad I'm not going to be virtualizing Windows any time soon...
 
+* I wasted a lot of time trying to get the docker image working when I could've just looked up the packages it installed and just used my existing RStudio installation.
+
 Nerdy explanation:
 ```
 I am inefficiently running Windows as host operating system when I could've switched to Linux which has a much better scheduler and hence more efficient use of my almost server-grade CPU.
