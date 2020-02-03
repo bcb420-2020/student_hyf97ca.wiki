@@ -56,5 +56,7 @@ Time elapsed: 2 hours
 In the morning I ran the code and it worked fine. I got a table of 40477 rows x 2 columns (just the mapping) vs 47817 rows x 7 columns in the original table.
 I also noticed that there were a LOT of missing entries even if this table is shorter than the original. Randomly googling a missing entry, ENSG00000238007, I found something about it being sense intronic, which makes sense that it doesn't have a HUGO entry.
 
+Scrolling through the list, I don't think there were any duplicate mappings. I should probably write an R expression to confirm this. I should also confirm that there aren't any duplicates in my counts file.
+
 ## Conclusion:
 
