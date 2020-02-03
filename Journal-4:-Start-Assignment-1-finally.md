@@ -54,5 +54,6 @@ Next step is to get the R docker image working so I can download this dataset pr
 
 I looked into the RPR-GEO2R learning unit and it wasn't quite relevant to assignment requirements, so I will skip that objective.
 
+I knew there was a prebuilt image somewhere, but scouring the course wiki I did not find any references of it, and I didn't save the link when it was announced. After several hours of half-hearted searching, it occurred to me to look on docker hub and I FINALLY found the (deprecated) image and started downloading it.
 
 ## Conclusion:
