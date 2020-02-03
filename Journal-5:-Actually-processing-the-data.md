@@ -80,8 +80,7 @@ summarized_hgnc_counts[which(summarized_hgnc_counts>1)[1:10]]
 There are quite a few duplicates.
 For instance, using RStudio to easily search through the id mapping:
 ```
-ensembl_gene_id
-hgnc_symbol
+ensembl_gene_id    hgnc_symbol
 12647	ENSG00000204290	BTNL2
 38959	ENSG00000224242	BTNL2
 39004	ENSG00000225845	BTNL2
