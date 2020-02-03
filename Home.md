@@ -19,6 +19,8 @@ Github: hyf97ca
 
 [Journal 3: Cramming general course prep before practice test](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-3:-Rushing-general-course-prep)
 
+[Journal 4: Assignment 1 first steps](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-4:-Start-Assignment-1-finally)
+
 # Insights
 
 * Docker was as slow as I thought it was going to be running in a quad-core VM Windows host on the latest and greatest PC hardware. Too bad I'm not going to be virtualizing Windows any time soon...
