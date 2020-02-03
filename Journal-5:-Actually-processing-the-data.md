@@ -45,7 +45,11 @@ I skimmed through the normalization and data overview slides, skipping implement
 because those were pretty complicated.
 
 I instead jumped straight to the conversion to HUGO.
-Using the code adapted from lecture 4, I got a 500 server error. It looked like biomaRt servers are down right now or something. I'll try again in the morning.
+Using the code adapted from lecture 4, I got a 500 server error.
+```
+Error in bmRequest(request = request, ssl.verifypeer = ssl.verifypeer, : Internal Server Error (HTTP 500).
+```
+It looked like biomaRt servers are down right now or something. I'll try again in the morning.
 
 Time elapsed: 2 hours
 
