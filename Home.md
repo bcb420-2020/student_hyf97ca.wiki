@@ -21,6 +21,8 @@ Github: hyf97ca
 
 [Journal 4: Assignment 1 first steps](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-4:-Start-Assignment-1-finally)
 
+[Journal 5: Data processing part of Assignment 1](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-5:-Actually-processing-the-data)
+
 # Insights
 
 * Docker was as slow as I thought it was going to be running in a quad-core VM Windows host on the latest and greatest PC hardware. Too bad I'm not going to be virtualizing Windows any time soon...
