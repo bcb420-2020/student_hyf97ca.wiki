@@ -38,6 +38,7 @@ First thing I did was go through Lecture 4 and add some lines to the R notebook 
 I had issues with the inline R statements until:
 
 1. I noticed that I copied the wrong line into the inline statement.
+
 2. I noticed that I forgot the 'r' at the beginning.
 
 I skimmed through the normalization and data overview slides, skipping implementation for now
