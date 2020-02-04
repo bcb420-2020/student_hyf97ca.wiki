@@ -92,5 +92,9 @@ For instance, using RStudio to easily search through the id mapping:
 ```
 I'm going to have to deal with these somehow.
 
+I finally started working through the overview statistics by following Lecture 4 closely.
+While I was making the boxplot, I got outliers of -Inf, but that could only mean that the filtering step somehow leaving behind zero values. I need to investigate this further.
+When making the graphs
+
 ## Conclusion:
 
