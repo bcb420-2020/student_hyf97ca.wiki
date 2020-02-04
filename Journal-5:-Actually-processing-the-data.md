@@ -94,7 +94,10 @@ I'm going to have to deal with these somehow.
 
 I finally started working through the overview statistics by following Lecture 4 closely.
 While I was making the boxplot, I got outliers of -Inf, but that could only mean that the filtering step was somehow leaving behind zero values. I need to investigate this further.
-When making the graphs
+
+Funny thing I encountered was after I normalized my data, I compared the cpm matrix with the one used by the preceding density plot, and they were NOT the same.
+
+However, after plotting the normalized density plot, the plots looked identical. It doesn't seem like the data was normalized to begin with, however, the file definitely looked like raw counts.
 
 ## Conclusion:
 
