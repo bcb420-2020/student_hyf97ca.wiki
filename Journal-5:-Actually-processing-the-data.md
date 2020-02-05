@@ -99,5 +99,15 @@ Funny thing I encountered was after I normalized my data, I compared the cpm mat
 
 However, after plotting the normalized density plot, the plots looked identical. It doesn't seem like the data was normalized to begin with, however, the file definitely looked like raw counts.
 
+Merging the identifiers was relatively straightforward once I figured out how to use the %in% operator.
+```
+hgnc_table <- normalized_filtered_counts_annot[which(!(normalized_filtered_counts_annot$ensembl_gene_id %in% ensembl_id_missing_gene)),]
+```
+The main problem I had was which order the vectors were supposed to be in.
+For future reference, you take the elements of the first vector and check it against everything in the second vector.
+If it is there, return true.
+
+Therefore, we also need to use a negation sign to flip all of the TRUE to FALSE and thus select the complement of the entries in ensembl_id_missing_gene.
+
 ## Conclusion:
 
