@@ -109,5 +109,27 @@ If it is there, return true.
 
 Therefore, we also need to use a negation sign to flip all of the TRUE to FALSE and thus select the complement of the entries in ensembl_id_missing_gene.
 
-## Conclusion:
+Now comes dealing with the duplicate HGNC symbols.
+It turns out, the filtering for low counts step eliminated ALL of the possible duplicate HGNC ids. Lucky me.
+However, if I needed to combine rows with duplicate HGNC symbols, I could use the aggregate function to sum them together.
 
+Creating the final data frame was trivial after all I went through.
+
+After all of that was done, I went over the questions listed at the bottom of the assignment.
+
+Time elapsed: 8 (!) hours
+
+Total time used: 11 hours
+
+## Conclusion:
+Going over the code in the slides in fine detail even with attending the lecture was difficult, time-consuming work.
+I did manage, but took almost double the time predicted.
+
+I skipped lecture so I could be guaranteed to finish this by 10pm.
+Will this have far-ranging effects on further steps? Possibly.
+
+I'm still bad at R and deserved the 62% I got on the quiz on general course prep.
+So many trivial things took so long for me to figure out.
+
+I ended up using the Docker instance of R port forwarded out of my home network and addressed using dynamic IP to be able to edit the same assignment file while I was on campus using my laptop.
+I guess that was kind of worth it? Or I could've just cloned my github repo on my laptop. Still probably a waste of time.
