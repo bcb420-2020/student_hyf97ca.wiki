@@ -23,6 +23,8 @@ Github: hyf97ca
 
 [Journal 5: Data processing part of Assignment 1](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-5:-Actually-processing-the-data)
 
+['Journal 6': Annotation data set: GENCODE](https://github.com/bcb420-2020/student_hyf97ca/wiki/GENCODE)
+
 # Insights
 
 * Docker was as slow as I thought it was going to be running in a quad-core VM Windows host on the latest and greatest PC hardware. Too bad I'm not going to be virtualizing Windows any time soon...
