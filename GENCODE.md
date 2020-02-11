@@ -1,6 +1,6 @@
 **1. What sort of data is it? What sort of information does it offer us?**
 
-The goal of GENCODE is to identify all functional elements in the human genome. It offers feature type, location, a variety of tags (is it the representative transcript? does it not start with ATG? etc), gene type (what kind of RNA does it encode for, if any?), status (machine generated? manual curation?) and mappings to a variety of identifiers.
+The goal of GENCODE is to identify all functional elements in the human genome. It offers feature type, location, a variety of tags (is it the representative transcript? does it not start with ATG? etc), gene type (what kind of RNA does it encode for, if any?), status (machine generated? manual curation?) and mappings to a variety of identifiers. GENCODE also has mouse annotation datasets.
 
 **2. When and where was it published? Was it published?**
 
@@ -31,4 +31,4 @@ There are alternate datasets also in GTF/GFF3, FASTA datasets for sequences, and
 
 **6. What identifiers are associated with these annotations?**
 
-ENSEMBL gene id, transcript id protein id, HGNC symbols, CCDS id, HAVANA gene id and transcript id, pseudogene or ontology id
+ENSEMBL gene id, transcript id and protein id, HGNC symbols, CCDS id, HAVANA gene id and transcript id, pseudogene or ontology id
