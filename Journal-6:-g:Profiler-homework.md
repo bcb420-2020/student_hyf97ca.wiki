@@ -34,6 +34,8 @@ Immunoreactive has immune linguistic root so therefore it makes the most sense o
 
 Yes: Only in GO:BP. response to stimulus, response to stress.
 
+Correction: Apparently not...
+
 Total time used: 10 min
 
 This was finished faster than expected.
