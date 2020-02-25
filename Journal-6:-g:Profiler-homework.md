@@ -32,6 +32,8 @@ Immunoreactive has immune linguistic root so therefore it makes the most sense o
 
 ### Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
 
+Yes: Only in GO:BP. response to stimulus, response to stress.
+
 Total time used: 10 min
 
 This was finished faster than expected.
