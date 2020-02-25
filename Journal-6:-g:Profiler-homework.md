@@ -18,7 +18,7 @@ GO biological process: immune response (280 T⋂Q)
 Reactome: Immune System (217 T⋂Q)
 WikiPathways: TYROBP Causal Network (61 T⋂Q)
 
-# Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+### Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
 GO biological process: response to interferon-gamma
 Reactome: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell
