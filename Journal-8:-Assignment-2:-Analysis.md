@@ -10,7 +10,7 @@
 
 EST time required: 8h
 
-Start date: 2020-02-29
+Start date: 2020-03-01
 
 Perform differential gene expression analysis on my dataset
 
