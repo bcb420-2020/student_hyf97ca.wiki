@@ -29,19 +29,30 @@ Mesenchymal:
 HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
 
 pvalue: 0.000
+
 ES: 0.86
+
 NES: 2.63
+
 FDR:  0.000
-# in Leading edge: 110
+
+\# in Leading edge: 110
+
 top gene: FBN1
 
 Immunoreactive:
 HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
 
 pvalue: 0.000
+
 ES: -0.86
+
 NES: -3.06
+
 DR:  0.000
-# in Leading edge: 68
+
+\# in Leading edge: 68
+
 top gene: PSMB9
+
 Total time used: 15 min
