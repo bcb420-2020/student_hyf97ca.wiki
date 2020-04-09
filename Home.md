@@ -23,15 +23,15 @@ Github: hyf97ca
 
 [Journal 5: Data processing part of Assignment 1](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-5:-Actually-processing-the-data)
 
-['Journal 6': Annotation data set: GENCODE](https://github.com/bcb420-2020/student_hyf97ca/wiki/GENCODE)
+[Journal 6: Annotation data set: GENCODE](https://github.com/bcb420-2020/student_hyf97ca/wiki/GENCODE)
 
-['Journal 7': A2 start](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-7:-Assignment-2-start)
+[Journal 7: A2 start](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-7:-Assignment-2-start)
 
-['Journal 8': A2 analysis](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-8:-Assignment-2:-Analysis)
+[Journal 8: A2 analysis](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-8:-Assignment-2:-Analysis)
 
-['Journal 9': GSEA homework](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-9:-GSEA)
+[Journal 9: GSEA homework](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-9:-GSEA)
 
-['Journal 10': A3](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-10:-Assignment-3-Prep)
+[Journal 10: A3](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-10:-Assignment-3-Prep)
 
 # Insights
 
