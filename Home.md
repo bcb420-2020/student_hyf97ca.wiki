@@ -25,6 +25,14 @@ Github: hyf97ca
 
 ['Journal 6': Annotation data set: GENCODE](https://github.com/bcb420-2020/student_hyf97ca/wiki/GENCODE)
 
+['Journal 7': A2 start](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-7:-Assignment-2-start)
+
+['Journal 8': A2 analysis](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-8:-Assignment-2:-Analysis)
+
+['Journal 9': GSEA homework](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-9:-GSEA)
+
+['Journal 10': A3](https://github.com/bcb420-2020/student_hyf97ca/wiki/Journal-10:-Assignment-3-Prep)
+
 # Insights
 
 * Docker was as slow as I thought it was going to be running in a quad-core VM Windows host on the latest and greatest PC hardware. Too bad I'm not going to be virtualizing Windows any time soon...
